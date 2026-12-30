@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Cubilete.sh</path>
+    <name>Cubilete</name>
+    <desc>Cubilete de dados de póker en español: mesa de 2 a 4 jugadores mezclando humanos e IA, LAN hasta 4 consolas, tres tiradas apartando dados.</desc>
+    <releasedate>20261229T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./cubilete/cover.png</image>
+  </game>
+</gameList>

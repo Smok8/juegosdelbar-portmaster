@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./CuatroEnRaya.sh</path>
+    <name>Cuatro en raya</name>
+    <desc>Cuatro en raya en español: cuatro niveles contra la máquina, dos jugadores local, LAN entre consolas, marcador y reloj opcional.</desc>
+    <releasedate>20261229T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./cuatroenraya/cover.png</image>
+  </game>
+</gameList>

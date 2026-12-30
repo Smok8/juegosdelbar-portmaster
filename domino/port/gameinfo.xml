@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Domino.sh</path>
+    <name>Dominó</name>
+    <desc>Dominó español por parejas: 28 fichas, salida con el doble seis, pasar, cierre y puntos. Humanos e IA en la misma consola y LAN hasta 4.</desc>
+    <releasedate>20261229T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./domino/cover.png</image>
+  </game>
+</gameList>
