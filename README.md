@@ -1,0 +1,49 @@
+# 🍻 Juegos del bar para PortMaster
+
+Los clásicos de mesa de bar de España, hechos desde cero en LÖVE, en español y todo con mando a 640×480, en el estilo de las apps de mesa: contra la máquina, en la misma consola y por LAN entre consolas en la misma Wi-Fi.
+
+| Juego | Qué es | Descarga |
+|---|---|---|
+| 🔴 [Cuatro en raya](cuatro-en-raya/) | Cuatro niveles con minimax, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cuatro-en-raya-v1/cuatroenraya-portmaster-v1.zip) |
+| 🎲 [Cubilete](cubilete/) | Dados de póker, hasta 4 humano/IA y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cubilete-v1/cubilete-portmaster-v1.zip) |
+| 🁢 [Dominó](domino/) | Por parejas, mesa de 4 y LAN hasta 4 con manos ocultas | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) |
+
+## 🔴 Cuatro en raya
+
+| Portada | En partida |
+|---|---|
+| [![Portada](cuatro-en-raya/screenshots/cover.png)](cuatro-en-raya/screenshots/cover.png) | [![En partida](cuatro-en-raya/screenshots/gameplay.png)](cuatro-en-raya/screenshots/gameplay.png) |
+
+Contra la máquina en cuatro niveles con minimax y poda alfa-beta (Fácil se despista, Experto mira ocho jugadas), dos jugadores en la misma consola y LAN entre dos consolas. Marcador guardado, reloj opcional, deshacer, pista, temas y partida guardada. Confirmado en RG40XX H/Knulli; LAN entre consolas y ROCKNIX sin confirmar.
+
+**Descarga:** [cuatroenraya-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cuatro-en-raya-v1/cuatroenraya-portmaster-v1.zip) (125.440 bytes, MD5 `4155925ebcedc74bda5592edccefa113`) · [Cómo se juega](cuatro-en-raya/COMO-SE-JUEGA.md) · [Cómo se hizo](cuatro-en-raya/COMO-SE-HIZO.md)
+
+## 🎲 Cubilete
+
+| Portada | En partida |
+|---|---|
+| [![Portada](cubilete/screenshots/cover.png)](cubilete/screenshots/cover.png) | [![En partida](cubilete/screenshots/gameplay.png)](cubilete/screenshots/gameplay.png) |
+
+Dados de póker de bar: cinco dados As, K, Q, J, roja y negra, tres tiradas apartando dados y jugadas de repóker a pareja, con el full ganando a la escalera. Hasta 4 jugadores mezclando humanos e IA en la misma consola y LAN hasta 4 con sala de espera. El cubilete se agita y los dados ruedan con su traqueteo. IA en tres niveles; la difícil calcula probabilidades exactas. Probado en RG40XX H; LAN entre consolas y ROCKNIX sin confirmar.
+
+**Descarga:** [cubilete-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cubilete-v1/cubilete-portmaster-v1.zip) (246.580 bytes, MD5 `e405964c6f1244f1f260bb9cbbfe3d72`) · [Cómo se juega](cubilete/COMO-SE-JUEGA.md) · [Cómo se hizo](cubilete/COMO-SE-HIZO.md)
+
+## 🁢 Dominó
+
+| Portada | En partida |
+|---|---|
+| [![Portada](domino/screenshots/cover.png)](domino/screenshots/cover.png) | [![En partida](domino/screenshots/gameplay.png)](domino/screenshots/gameplay.png) |
+
+Dominó español por parejas: 28 fichas doble-seis, siete por jugador, sin robo, salida con el doble seis, cierre y puntos de las fichas rivales. Mesa de 4 mezclando humanos e IA y LAN hasta 4 con manos ocultas de verdad. La IA deduce fallos de los pases; la difícil imagina repartos compatibles y simula el resto de la mano. Primera prueba en RG40XX H con buena pinta; LAN entre consolas y ROCKNIX sin confirmar.
+
+**Descarga:** [domino-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) (137.787 bytes, MD5 `634e20bd793fd7ccc7b9e1f60e66500c`) · [Cómo se juega](domino/COMO-SE-JUEGA.md) · [Cómo se hizo](domino/COMO-SE-HIZO.md)
+
+## 📥 Instalación
+
+Copia el zip en `ports/autoinstall` de la tarjeta y abre PortMaster: se instala solo. Requiere un firmware con LÖVE (Knulli/ROCKNIX/ArkOS con PortMaster).
+
+## 🎮 Controles
+
+Cruceta/stick para elegir, **A** confirmar, **B** volver o pausa, **Start** pausa y **Select+Start** salir. Cada juego detalla los suyos en su guía.
+
+Juegos propios sin assets externos, porter Smok. Código, tests y paquete PortMaster de cada juego en su carpeta.
