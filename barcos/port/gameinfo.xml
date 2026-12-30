@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Barcos.sh</path>
+    <name>Hundir los barcos</name>
+    <desc>El clásico de papel cuadriculado en español: flota clásica, IA con memoria en tres niveles, dos jugadores con pase de consola y LAN entre dos consolas con tableros ocultos.</desc>
+    <releasedate>20261230T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./barcos/cover.png</image>
+  </game>
+</gameList>

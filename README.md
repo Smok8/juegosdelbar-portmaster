@@ -7,6 +7,8 @@ Los clásicos de mesa de bar de España, hechos desde cero en LÖVE, en español
 | 🔴 [Cuatro en raya](cuatro-en-raya/) | Cuatro niveles con minimax, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cuatro-en-raya-v1/cuatroenraya-portmaster-v1.zip) |
 | 🎲 [Cubilete](cubilete/) | Dados de póker, hasta 4 humano/IA y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cubilete-v1/cubilete-portmaster-v1.zip) |
 | 🁢 [Dominó](domino/) | Por parejas, mesa de 4 y LAN hasta 4 con manos ocultas | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) |
+| 🪙 [Los chinos](chinos/) | Esconder monedas y cantar el total, 2-4 jugadores y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/chinos-v1/chinos-portmaster-v1.zip) |
+| 🚢 [Hundir los barcos](barcos/) | Flota clásica, IA en tres niveles, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/barcos-v1/barcos-portmaster-v1.zip) |
 
 ## 🔴 Cuatro en raya
 
@@ -37,6 +39,26 @@ Dados de póker de bar: cinco dados As, K, Q, J, roja y negra, tres tiradas apar
 Dominó español por parejas: 28 fichas doble-seis, siete por jugador, sin robo, salida con el doble seis, cierre y puntos de las fichas rivales. Mesa de 4 mezclando humanos e IA y LAN hasta 4 con manos ocultas de verdad. La IA deduce fallos de los pases; la difícil imagina repartos compatibles y simula el resto de la mano. Primera prueba en RG40XX H con buena pinta; LAN entre consolas y ROCKNIX sin confirmar.
 
 **Descarga:** [domino-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) (137.787 bytes, MD5 `634e20bd793fd7ccc7b9e1f60e66500c`) · [Cómo se juega](domino/COMO-SE-JUEGA.md) · [Cómo se hizo](domino/COMO-SE-HIZO.md)
+
+## 🪙 Los chinos
+
+| Portada | En partida |
+|---|---|
+| [![Portada](chinos/screenshots/cover.png)](chinos/screenshots/cover.png) | [![En partida](chinos/screenshots/gameplay.png)](chinos/screenshots/gameplay.png) |
+
+Cada jugador esconde de 0 a 3 monedas en el puño y por turnos se canta cuántas hay en total, sin repetir número: gana la mano quien acierta. Partidas a 2 o 5 manos y opción de retirar moneda, de 2 a 4 jugadores mezclando humanos e IA en la misma consola —con pantalla de pase para no ver los puños— y LAN hasta 4 con puños ocultos de verdad. La IA difícil aprende cuánto escondes y cuánto faroleas. Probado en RG40XX H; LAN entre consolas y ROCKNIX sin confirmar.
+
+**Descarga:** [chinos-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/chinos-v1/chinos-portmaster-v1.zip) (137.822 bytes, MD5 `80a8038076e40c5c04d9004709492b4b`) · [Cómo se juega](chinos/COMO-SE-JUEGA.md) · [Cómo se hizo](chinos/COMO-SE-HIZO.md)
+
+## 🚢 Hundir los barcos
+
+| Portada | En partida |
+|---|---|
+| [![Portada](barcos/screenshots/cover.png)](barcos/screenshots/cover.png) | [![En partida](barcos/screenshots/gameplay.png)](barcos/screenshots/gameplay.png) |
+
+Flota clásica 5-4-3-3-2 en tablero 10×10, barcos sin tocarse ni en diagonal, colocación a mano o al azar y tocado que repite turno como en papel. Contra la IA en tres niveles —la difícil calcula densidad de probabilidad—, dos jugadores en la misma consola con pantalla de pase y LAN entre dos consolas con tableros ocultos. Mar con oleaje, radar, proyectil en arco y barco hundiéndose con burbujas. Probado en RG40XX H, «muy chulo»; LAN entre consolas y ROCKNIX sin confirmar.
+
+**Descarga:** [barcos-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/barcos-v1/barcos-portmaster-v1.zip) (158.093 bytes, MD5 `642b52a0d753c1ec692455ced6433a33`) · [Cómo se juega](barcos/COMO-SE-JUEGA.md) · [Cómo se hizo](barcos/COMO-SE-HIZO.md)
 
 ## 📥 Instalación
 

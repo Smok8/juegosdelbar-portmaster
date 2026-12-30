@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Chinos.sh</path>
+    <name>Los chinos</name>
+    <desc>El juego de bar de las monedas en el puño en español: mesa de 2 a 4 jugadores mezclando humanos e IA, LAN hasta 4 consolas, cantar el total sin repetir.</desc>
+    <releasedate>20261230T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./chinos/cover.png</image>
+  </game>
+</gameList>
