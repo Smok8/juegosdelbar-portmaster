@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Trivial.sh</path>
+    <name>Trivial</name>
+    <desc>El juego de preguntas del bar: 360 preguntas en español, tablero circular con quesitos, 1 a 4 jugadores mezclando humanos e IA.</desc>
+    <releasedate>20261230T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./trivial/cover.png</image>
+  </game>
+</gameList>

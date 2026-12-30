@@ -9,6 +9,7 @@ Los clásicos de mesa de bar de España, hechos desde cero en LÖVE, en español
 | 🁢 [Dominó](domino/) | Por parejas, mesa de 4 y LAN hasta 4 con manos ocultas | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) |
 | 🪙 [Los chinos](chinos/) | Esconder monedas y cantar el total, 2-4 jugadores y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/chinos-v1/chinos-portmaster-v1.zip) |
 | 🚢 [Hundir los barcos](barcos/) | Flota clásica, IA en tres niveles, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/barcos-v1/barcos-portmaster-v1.zip) |
+| 🧀 [Trivial](trivial/) | 360 preguntas en español, quesitos, 1-4 jugadores en la misma consola | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/trivial-v1/trivial-portmaster-v1.zip) |
 
 ## 🔴 Cuatro en raya
 
@@ -59,6 +60,16 @@ Cada jugador esconde de 0 a 3 monedas en el puño y por turnos se canta cuántas
 Flota clásica 5-4-3-3-2 en tablero 10×10, barcos sin tocarse ni en diagonal, colocación a mano o al azar y tocado que repite turno como en papel. Contra la IA en tres niveles —la difícil calcula densidad de probabilidad—, dos jugadores en la misma consola con pantalla de pase y LAN entre dos consolas con tableros ocultos. Mar con oleaje, radar, proyectil en arco y barco hundiéndose con burbujas. Probado en RG40XX H, «muy chulo»; LAN entre consolas y ROCKNIX sin confirmar.
 
 **Descarga:** [barcos-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/barcos-v1/barcos-portmaster-v1.zip) (158.093 bytes, MD5 `642b52a0d753c1ec692455ced6433a33`) · [Cómo se juega](barcos/COMO-SE-JUEGA.md) · [Cómo se hizo](barcos/COMO-SE-HIZO.md)
+
+## 🧀 Trivial
+
+| Portada | En partida |
+|---|---|
+| [![Portada](trivial/screenshots/cover.png)](trivial/screenshots/cover.png) | [![En partida](trivial/screenshots/gameplay.png)](trivial/screenshots/gameplay.png) |
+
+El juego de preguntas de sobremesa: tablero circular original de 36 casillas, dado, seis categorías y quesitos por conseguir. **360 preguntas propias en español**, 60 por categoría —Geografía, Historia, Arte y literatura, Ciencia y naturaleza, Deportes y ocio y Espectáculos— y tres dificultades, sin repetir dentro de la partida. De 1 a 4 jugadores en la misma consola mezclando humanos e IA; tras tirar eliges sentido viendo dónde caerías, acierto sigue tirando y fallo pasa turno. Modo rápido a 3 quesitos o clásico a 6 con pregunta final, temporizador configurable, estadísticas por categoría y rachas, temas, sonidos, marcador y partida guardada. Sin LAN en v1: es de sobremesa pasándose la consola. Primera prueba con buena pinta; ROCKNIX sin confirmar.
+
+**Descarga:** [trivial-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/trivial-v1/trivial-portmaster-v1.zip) (224.042 bytes, MD5 `c887785d6376c6e908acd76f4f1f71a7`) · [Cómo se juega](trivial/COMO-SE-JUEGA.md) · [Cómo se hizo](trivial/COMO-SE-HIZO.md)
 
 ## 📥 Instalación
 
