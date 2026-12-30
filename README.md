@@ -80,3 +80,7 @@ Copia el zip en `ports/autoinstall` de la tarjeta y abre PortMaster: se instala 
 Cruceta/stick para elegir, **A** confirmar, **B** volver o pausa, **Start** pausa y **Select+Start** salir. Cada juego detalla los suyos en su guía.
 
 Juegos propios sin assets externos, porter Smok. Código, tests y paquete PortMaster de cada juego en su carpeta.
+
+## ⚖️ Licencia
+
+Código, documentación, preguntas y arte propios bajo licencia [MIT](LICENSE). Puedes usarlos, copiarlos, modificarlos y redistribuirlos conservando el aviso de copyright y la licencia.
