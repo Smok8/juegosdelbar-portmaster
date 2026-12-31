@@ -10,6 +10,7 @@ Los clásicos de mesa de bar de España, hechos desde cero en LÖVE, en español
 | 🪙 [Los chinos](chinos/) | Esconder monedas y cantar el total, 2-4 jugadores y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/chinos-v1/chinos-portmaster-v1.zip) |
 | 🚢 [Hundir los barcos](barcos/) | Flota clásica, IA en tres niveles, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/barcos-v1/barcos-portmaster-v1.zip) |
 | 🧀 [Trivial](trivial/) | 360 preguntas en español, quesitos, 1-4 jugadores en la misma consola | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/trivial-v1/trivial-portmaster-v1.zip) |
+| 🎯 [Diana electrónica](diana/) | 301/501, Cricket, Count Up, Shanghai y Reloj, tiro analógico, 1-4 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/diana-v1/diana-portmaster-v1.zip) |
 
 ## 🔴 Cuatro en raya
 
@@ -71,13 +72,23 @@ El juego de preguntas de sobremesa: tablero circular original de 36 casillas, da
 
 **Descarga:** [trivial-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/trivial-v1/trivial-portmaster-v1.zip) (224.042 bytes, MD5 `c887785d6376c6e908acd76f4f1f71a7`) · [Cómo se juega](trivial/COMO-SE-JUEGA.md) · [Cómo se hizo](trivial/COMO-SE-HIZO.md)
 
+## 🎯 Diana electrónica
+
+| Portada | En partida |
+|---|---|
+| [![Portada](diana/screenshots/cover.png)](diana/screenshots/cover.png) | [![En partida](diana/screenshots/gameplay.png)](diana/screenshots/gameplay.png) |
+
+La máquina de dardos del bar: diana clásica con dobles, triples y bull, marcador electrónico y los modos de máquina —**301 y 501** con salida a doble configurable, bust y pista de cierre, **Cricket**, **Count Up**, **Shanghai** y **Reloj**—. Mecánica de tiro analógica: apuntas con el stick izquierdo con pulso de mano que crece con el tiempo, lanzas con gesto del stick derecho o manteniendo **A** con barra de potencia y zona verde; flojo cae o rebota y pasado se dispersa. De 1 a 4 jugadores mezclando humanos e IA en la misma consola y LAN hasta 4 consolas con anfitrión que valida cada tiro. Pendiente de confirmar en hardware: ejes analógicos, sensación de pulso/potencia, audio en Knulli, descubrimiento LAN entre consolas y ROCKNIX.
+
+**Descarga:** [diana-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/diana-v1/diana-portmaster-v1.zip) (264.232 bytes, MD5 `31c7f626543953e9f505100bea0aa56c`) · [Cómo se juega](diana/COMO-SE-JUEGA.md) · [Cómo se hizo](diana/COMO-SE-HIZO.md)
+
 ## 📥 Instalación
 
 Copia el zip en `ports/autoinstall` de la tarjeta y abre PortMaster: se instala solo. Requiere un firmware con LÖVE (Knulli/ROCKNIX/ArkOS con PortMaster).
 
 ## 🎮 Controles
 
-Cruceta/stick para elegir, **A** confirmar, **B** volver o pausa, **Start** pausa y **Select+Start** salir. Cada juego detalla los suyos en su guía.
+Cruceta/stick para elegir, **A** confirmar, **B** volver o pausa, **Start** pausa y **Select+Start** salir. La Diana usa además los dos sticks analógicos para apuntar y lanzar. Cada juego detalla los suyos en su guía.
 
 Juegos propios sin assets externos, porter Smok. Código, tests y paquete PortMaster de cada juego en su carpeta.
 

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Diana.sh</path>
+    <name>Diana electrónica</name>
+    <desc>La máquina de dardos del bar: 301, 501, Cricket, Count Up, Shanghai y Reloj, 1 a 4 jugadores y LAN.</desc>
+    <releasedate>20261231T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./diana/cover.png</image>
+  </game>
+</gameList>
