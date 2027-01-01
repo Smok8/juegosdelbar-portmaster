@@ -96,10 +96,8 @@ motor 140 PASS, mando falso partida completa PASS y LAN
 anfitrión+invitado PASS. Se mantiene la v1 al no estar
 publicada todavía.
 
-## Pendiente de hardware
+## Hardware
 
-Rótulos físicos, ejes analógicos reales (orden y signo del
-stick derecho para el gesto), sensación de pulso/potencia,
-audio en Knulli, descubrimiento LAN entre consolas reales (si
-falla, IP a mano) y ROCKNIX. Sin publicar hasta el visto bueno
-en la RG40XX H.
+Confirmada en RG40XX H/Knulli. Quedan sin confirmar el
+descubrimiento LAN entre consolas reales (si falla, IP a mano)
+y ROCKNIX.

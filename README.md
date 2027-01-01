@@ -1,4 +1,4 @@
-# 🍻 Juegos del bar para PortMaster
+# 🍺 Juegos del bar para PortMaster
 
 Los clásicos de mesa de bar de España, hechos desde cero en LÖVE, en español y todo con mando a 640×480, en el estilo de las apps de mesa: contra la máquina, en la misma consola y por LAN entre consolas en la misma Wi-Fi.
 
@@ -6,8 +6,8 @@ Los clásicos de mesa de bar de España, hechos desde cero en LÖVE, en español
 |---|---|---|
 | 🔴 [Cuatro en raya](cuatro-en-raya/) | Cuatro niveles con minimax, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cuatro-en-raya-v1/cuatroenraya-portmaster-v1.zip) |
 | 🎲 [Cubilete](cubilete/) | Dados de póker, hasta 4 humano/IA y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cubilete-v1/cubilete-portmaster-v1.zip) |
-| 🁢 [Dominó](domino/) | Por parejas, mesa de 4 y LAN hasta 4 con manos ocultas | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) |
-| 🪙 [Los chinos](chinos/) | Esconder monedas y cantar el total, 2-4 jugadores y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/chinos-v1/chinos-portmaster-v1.zip) |
+| 🀄 [Dominó](domino/) | Por parejas, mesa de 4 y LAN hasta 4 con manos ocultas | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) |
+| 💰 [Los chinos](chinos/) | Esconder monedas y cantar el total, 2-4 jugadores y LAN hasta 4 | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/chinos-v1/chinos-portmaster-v1.zip) |
 | 🚢 [Hundir los barcos](barcos/) | Flota clásica, IA en tres niveles, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/barcos-v1/barcos-portmaster-v1.zip) |
 | 🧀 [Trivial](trivial/) | 360 preguntas en español, quesitos, 1-4 jugadores en la misma consola | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/trivial-v1/trivial-portmaster-v1.zip) |
 | 🎯 [Diana electrónica](diana/) | 301/501, Cricket, Count Up, Shanghai y Reloj, tiro analógico, 1-4 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/diana-v1/diana-portmaster-v1.zip) |
@@ -33,7 +33,7 @@ Dados de póker de bar: cinco dados As, K, Q, J, roja y negra, tres tiradas apar
 
 **Descarga:** [cubilete-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/cubilete-v1/cubilete-portmaster-v1.zip) (246.580 bytes, MD5 `e405964c6f1244f1f260bb9cbbfe3d72`) · [Cómo se juega](cubilete/COMO-SE-JUEGA.md) · [Cómo se hizo](cubilete/COMO-SE-HIZO.md)
 
-## 🁢 Dominó
+## 🀄 Dominó
 
 | Portada | En partida |
 |---|---|
@@ -43,7 +43,7 @@ Dominó español por parejas: 28 fichas doble-seis, siete por jugador, sin robo,
 
 **Descarga:** [domino-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/domino-v1/domino-portmaster-v1.zip) (137.787 bytes, MD5 `634e20bd793fd7ccc7b9e1f60e66500c`) · [Cómo se juega](domino/COMO-SE-JUEGA.md) · [Cómo se hizo](domino/COMO-SE-HIZO.md)
 
-## 🪙 Los chinos
+## 💰 Los chinos
 
 | Portada | En partida |
 |---|---|
@@ -79,7 +79,7 @@ El juego de preguntas de sobremesa: tablero circular original de 36 casillas, da
 |---|---|
 | [![Portada](diana/screenshots/cover.png)](diana/screenshots/cover.png) | [![En partida](diana/screenshots/gameplay.png)](diana/screenshots/gameplay.png) |
 
-La máquina de dardos del bar: diana clásica con dobles, triples y bull, marcador electrónico y los modos de máquina —**301 y 501** con salida a doble configurable, bust y pista de cierre, **Cricket**, **Count Up**, **Shanghai** y **Reloj**—. Mecánica de tiro analógica: apuntas con el stick izquierdo con pulso de mano que crece con el tiempo, lanzas con gesto del stick derecho o manteniendo **A** con barra de potencia y zona verde; flojo cae o rebota y pasado se dispersa. De 1 a 4 jugadores mezclando humanos e IA en la misma consola y LAN hasta 4 consolas con anfitrión que valida cada tiro. Pendiente de confirmar en hardware: ejes analógicos, sensación de pulso/potencia, audio en Knulli, descubrimiento LAN entre consolas y ROCKNIX.
+La máquina de dardos del bar: diana clásica con dobles, triples y bull, marcador electrónico y los modos de máquina —**301 y 501** con salida a doble configurable, bust y pista de cierre, **Cricket**, **Count Up**, **Shanghai** y **Reloj**—. Mecánica de tiro analógica: apuntas con el stick izquierdo con pulso de mano que crece con el tiempo, lanzas con gesto del stick derecho o manteniendo **A** con barra de potencia y zona verde; flojo cae o rebota y pasado se dispersa. De 1 a 4 jugadores mezclando humanos e IA en la misma consola y LAN hasta 4 consolas con anfitrión que valida cada tiro. Confirmada en RG40XX H/Knulli; descubrimiento LAN entre consolas y ROCKNIX sin confirmar.
 
 **Descarga:** [diana-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/diana-v1/diana-portmaster-v1.zip) (264.232 bytes, MD5 `31c7f626543953e9f505100bea0aa56c`) · [Cómo se juega](diana/COMO-SE-JUEGA.md) · [Cómo se hizo](diana/COMO-SE-HIZO.md)
 
@@ -89,7 +89,7 @@ La máquina de dardos del bar: diana clásica con dobles, triples y bull, marcad
 |---|---|
 | [![Portada](miniguay/screenshots/cover.png)](miniguay/screenshots/cover.png) | [![En partida](miniguay/screenshots/gameplay.png)](miniguay/screenshots/gameplay.png) |
 
-Tragaperras recreada con arte propio: tres visores con figuras de puntos de luz, marquesina de bombillas, plan de ganancias y bandeja de monedas. Apuestas de 25, 50 o 100 **créditos ficticios** —sin dinero real—, tres manzanas con 25 dan el premio gordo de **5000**, Doble o Nada rojo o negro, cobro a la bandeja y fianza del camarero si te quedas sin créditos. Todo se guarda entre sesiones. Pendiente de confirmar en hardware: rótulos físicos, audio en Knulli, sensación del giro y ROCKNIX.
+Tragaperras recreada con arte propio: tres visores con figuras de puntos de luz, marquesina de bombillas, plan de ganancias y bandeja de monedas. Apuestas de 25, 50 o 100 **créditos ficticios** —sin dinero real—, tres manzanas con 25 dan el premio gordo de **5000**, Doble o Nada rojo o negro, cobro a la bandeja y fianza del camarero si te quedas sin créditos. Todo se guarda entre sesiones. Confirmada en RG40XX H/Knulli; ROCKNIX sin confirmar.
 
 **Descarga:** [miniguay-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/miniguay-v1/miniguay-portmaster-v1.zip) (105.163 bytes, MD5 `71342ec63b4e5d30724dcd5d873b41a7`) · [Cómo se juega](miniguay/COMO-SE-JUEGA.md) · [Cómo se hizo](miniguay/COMO-SE-HIZO.md)
 
@@ -103,6 +103,6 @@ Cruceta/stick para elegir, **A** confirmar, **B** volver o pausa, **Start** paus
 
 Juegos propios sin assets externos, porter Smok. Código, tests y paquete PortMaster de cada juego en su carpeta.
 
-## ⚖️ Licencia
+## 📄 Licencia
 
 Código, documentación, preguntas y arte propios bajo licencia [MIT](LICENSE). Puedes usarlos, copiarlos, modificarlos y redistribuirlos conservando el aviso de copyright y la licencia.

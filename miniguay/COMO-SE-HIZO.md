@@ -65,7 +65,6 @@ La portada lleva el subtítulo «TRAGAPERRAS» a secas.
 - Capturas revisadas; corregidos el solape de la línea de cereza en
   el plan de ganancias y el mensaje inferior, que quedaba oscuro.
 
-## Pendiente de hardware
+## Hardware
 
-Rótulos físicos, audio en Knulli, sensación del giro y ROCKNIX.
-Publicada en v1; prueba en la RG40XX H pendiente de confirmar.
+Confirmada en RG40XX H/Knulli. ROCKNIX sin confirmar.
