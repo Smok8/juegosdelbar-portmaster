@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./MiniGuay.sh</path>
+    <name>Mini Guay</name>
+    <desc>La tragaperras de visores luminosos del bar de los 80: tres visores, premio gordo de 5000 y Doble o Nada, con créditos ficticios.</desc>
+    <releasedate>20261231T000000</releasedate>
+    <developer>Smok</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./miniguay/cover.png</image>
+  </game>
+</gameList>

@@ -11,6 +11,7 @@ Los clásicos de mesa de bar de España, hechos desde cero en LÖVE, en español
 | 🚢 [Hundir los barcos](barcos/) | Flota clásica, IA en tres niveles, 2 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/barcos-v1/barcos-portmaster-v1.zip) |
 | 🧀 [Trivial](trivial/) | 360 preguntas en español, quesitos, 1-4 jugadores en la misma consola | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/trivial-v1/trivial-portmaster-v1.zip) |
 | 🎯 [Diana electrónica](diana/) | 301/501, Cricket, Count Up, Shanghai y Reloj, tiro analógico, 1-4 jugadores y LAN | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/diana-v1/diana-portmaster-v1.zip) |
+| 🎰 [Mini Guay](miniguay/) | Tragaperras de visores luminosos, créditos ficticios, premio gordo 5000 y Doble o Nada | [zip v1](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/miniguay-v1/miniguay-portmaster-v1.zip) |
 
 ## 🔴 Cuatro en raya
 
@@ -82,13 +83,23 @@ La máquina de dardos del bar: diana clásica con dobles, triples y bull, marcad
 
 **Descarga:** [diana-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/diana-v1/diana-portmaster-v1.zip) (264.232 bytes, MD5 `31c7f626543953e9f505100bea0aa56c`) · [Cómo se juega](diana/COMO-SE-JUEGA.md) · [Cómo se hizo](diana/COMO-SE-HIZO.md)
 
+## 🎰 Mini Guay
+
+| Portada | En partida |
+|---|---|
+| [![Portada](miniguay/screenshots/cover.png)](miniguay/screenshots/cover.png) | [![En partida](miniguay/screenshots/gameplay.png)](miniguay/screenshots/gameplay.png) |
+
+Tragaperras recreada con arte propio: tres visores con figuras de puntos de luz, marquesina de bombillas, plan de ganancias y bandeja de monedas. Apuestas de 25, 50 o 100 **créditos ficticios** —sin dinero real—, tres manzanas con 25 dan el premio gordo de **5000**, Doble o Nada rojo o negro, cobro a la bandeja y fianza del camarero si te quedas sin créditos. Todo se guarda entre sesiones. Pendiente de confirmar en hardware: rótulos físicos, audio en Knulli, sensación del giro y ROCKNIX.
+
+**Descarga:** [miniguay-portmaster-v1.zip](https://github.com/Smok8/juegosdelbar-portmaster/releases/download/miniguay-v1/miniguay-portmaster-v1.zip) (105.163 bytes, MD5 `71342ec63b4e5d30724dcd5d873b41a7`) · [Cómo se juega](miniguay/COMO-SE-JUEGA.md) · [Cómo se hizo](miniguay/COMO-SE-HIZO.md)
+
 ## 📥 Instalación
 
 Copia el zip en `ports/autoinstall` de la tarjeta y abre PortMaster: se instala solo. Requiere un firmware con LÖVE (Knulli/ROCKNIX/ArkOS con PortMaster).
 
 ## 🎮 Controles
 
-Cruceta/stick para elegir, **A** confirmar, **B** volver o pausa, **Start** pausa y **Select+Start** salir. La Diana usa además los dos sticks analógicos para apuntar y lanzar. Cada juego detalla los suyos en su guía.
+Cruceta/stick para elegir, **A** confirmar, **B** volver o pausa, **Start** pausa y **Select+Start** salir. La Diana usa además los dos sticks analógicos para apuntar y lanzar, y la Mini Guay se maneja con A, X, Y, B y L1. Cada juego detalla los suyos en su guía.
 
 Juegos propios sin assets externos, porter Smok. Código, tests y paquete PortMaster de cada juego en su carpeta.
 
